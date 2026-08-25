@@ -1,3 +1,0 @@
-git remote add origin SEU_REPO
-git branch -M main
-git push -u origin main
